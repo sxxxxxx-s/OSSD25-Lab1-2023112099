@@ -41,7 +41,7 @@ for epoch in range(epochs):
     optimizer.step()  # 更新权重
 
     loss_history.append(loss.item())
-    if (epoch + 1) % 100 == 0:
+    if (epoch + 1) % 1 == 0:
         print(f'Epoch [{epoch+1}/{epochs}], Loss: {loss.item():.6f}')
 
 # 绘制并保存损失曲线

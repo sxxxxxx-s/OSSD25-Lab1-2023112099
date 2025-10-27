@@ -114,11 +114,11 @@ with torch.no_grad():
         acc_list = acc.view(-1).tolist()
 
         for xi, yt, yp, ai in zip(xs, yt_list, yp_list, acc_list):
-            print(f"x={xi:.6f}, sin(x)={yt:.6f}, pred={yp:.6f}, 准确率={ai:.4f}")
+            print(f"x={xi:.6f}, sin(x)={yt:.6f}, pred（预测值）={yp:.6f}, 准确率={ai:.4f}")
 
         mean_acc = acc.mean().item()
         median_acc = acc.median().item()
         min_acc = acc.min().item()
         frac_ge_90pct = (acc >= 0.9).float().mean().item() * 100.0
-        print(f"- 平均准确率: {mean_acc:.6f}")
+        print(f"- 平均准确率为: {mean_acc:.6f}")
 # ...existing code...

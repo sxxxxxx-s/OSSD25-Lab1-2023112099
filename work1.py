@@ -120,5 +120,5 @@ with torch.no_grad():
         median_acc = acc.median().item()
         min_acc = acc.min().item()
         frac_ge_90pct = (acc >= 0.9).float().mean().item() * 100.0
-        print(f"- 平均准确率: {mean_acc:.6f}")
+        print(f"- 平均准确率为: {mean_acc:.6f}")
 # ...existing code...
